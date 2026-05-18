@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Kumar Vallepu 👋
 
-<!--
-**kumar-vallepu/kumar-vallepu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer focused on building intelligent systems using Machine Learning, Computer Vision, and Intelligent Automation.
 
-Here are some ideas to get you started:
+## 🚀 Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Predictive Maintenance Systems
+* Computer Vision Applications
+* Intelligent Automation Workflows
+* Multimodal AI Systems
+* Real-Time AI Interaction Systems
+
+## 🛠️ Tech Stack
+
+* Python
+* Machine Learning
+* OpenCV
+* Streamlit
+* Scikit-learn
+* Pandas & NumPy
+* Plotly
+* MediaPipe
+* Gemini API
+
+## 📌 Featured Project
+
+### Aircraft Predictive Maintenance System
+
+AI-based predictive maintenance system for aircraft engines using Machine Learning and NASA CMAPSS sensor data.
+
+🔗 Live Demo:
+https://aircraft-maintenance-ai.streamlit.app
+
+🔗 Repository:
+https://github.com/kumar-vallepu/aircraft-maintenance-ai
+
+## 📫 Connect With Me
+
+* LinkedIn: https://linkedin.com/in/kumar-vallepu
+* GitHub: https://github.com/kumar-vallepu
